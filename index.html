@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendendo usar javascript no html</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Cabeçario -->
+    <header class="topo">
+        <div class="container">
+            <p class="identificacao">Linguagem de script para o Web</p>
+            <h1 id="titulo-principal">Painel Interativo de Cursos</h1>
+            <p id="subtitulo">
+                Explore os cursos e conheça suas principais caracteristicas.
+            </p>
+
+            <button id="btn-tema" class="botao botao--secundario" type="button">
+                Alternar destaque
+            </button>
+        </div>
+    </header>
+
+    <!-- Corpo da página -->
+    <main class="container">
+        <section class="painel-filtros">
+            <div class="campo">
+                <label for="campo-busca">Buscar curso</label>
+                <input type="search" id="campo-busca"
+                    placeholder="Digite o nome do curso...">
+            </div>
+
+            <div class="campo">
+                <label for="filtro-area">Filtrar por área</label>
+                <select id="filtro-area">
+                    <option value="todos">Todas as área</option>
+                    <option value="programacao">Programação</option>
+                    <option value="infraestrutura">Infraestrutura</option>
+                    <option value="design">Design</option>
+                </select>
+            </div>
+            <button id="btn-limpar" class="botao" type="button">Limpar filtros</button>
+        </section>
+
+        <p id="mensagem" class="mensagem" role="status">
+            Explore os cursos disponíveis.
+        </p>
+
+        <section id="lista-cursos" class="grade-cursos" aria-label="Lista de Cursos">
+            
+        </section>
+
+        <section class="painel-cadastro">
+            <h2>Adicionar curso</h2>
+            <form id="form-cadastro">
+                <div class="campo">
+                    <label for="nome-curso">Nome do curso</label>
+                    <input id="nome-curso" name="nome" type="text"
+                        required placeholder="Ex.: python">
+                </div>
+                <div class="campo">
+                    <label for="area-curso">Área</label>
+                    <select name="area" id="area-curso">
+                        <option value="programacao">Programação</option>
+                        <option value="infraestrutura">Infraestrutura</option>
+                        <option value="desing">Design</option>
+                    </select>
+                </div>
+                <button class="botao botao--principal" type="submit">Cadastrar curso</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p>Projeto didático - Javascript e DOM</p>
+    </footer>
+</body>
+</html>
